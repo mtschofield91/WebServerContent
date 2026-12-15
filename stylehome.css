@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Chango&family=Felipa&family=Jim+Nightshade&display=swap');
+
+body
+{
+
+    background-color:#F0EBD1 ;
+}
+
+header
+{
+    font-family:"Jim Nightshade", cursive;
+    font-weight: bolder;
+    font-style: normal;
+    font-size: 200%;
+    color: black;
+    text-align: center;
+    border: 10%;
+    border-style: solid;
+    border-color: black;
+    background-color: white;
+    margin-bottom: 5%;
+}
+
+
+span
+{
+    color: red;
+    font-size: 200%;
+    font-weight: bolder;
+    background-color: white;
+}
+
+
+nav
+{
+    font-family: "Jim Nightshade", cursive;
+    font-style: normal;
+    background-color: #B32727;
+    font-size: 225%;
+    list-style: square;
+    border-style: solid;
+    border: 10%;
+    text-align: center;
+}
+
+ul
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    list-style: none;
+    text-align: center;
+    margin: 5%;
+}
+
+a
+{
+    color: black;
+    font-weight: bolder;
+    text-align: center;
+    text-decoration: none;
+    
+}
+
+main
+{
+    font-family:"Jim Nightshade", cursive;
+    font-weight: bolder;
+    font-style: normal;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+h2
+{
+    font-size: 200%;
+    font-weight: bolder;
+    text-align: center;
+    border-bottom-style: solid;
+    margin: 5%;
+}
+
+section img
+{
+    width: 100%;
+    display: block;
+    margin-top: 20%;
+    margin-bottom: 20%;
+}
+
+section
+{
+    border-style: solid;
+    border: 10%;
+    border-width: 100%;
+    text-align: center;
+}
+
+article p
+{
+    font-size: 150%;
+    text-align: center;
+    margin: 25%;
+    background-color: white;
+    border-style: solid;
+}
+
+a img
+{
+    display: block;
+    margin-left: 25%;
+    width: 50%;
+
+}
+
+section p
+{
+    font-size: 150%;
+    margin: 25%;
+}
